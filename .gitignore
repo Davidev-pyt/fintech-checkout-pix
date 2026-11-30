@@ -1,0 +1,11 @@
+# Dependências Node / React
+node_modules/
+dist/
+
+# Ambiente Python
+venv/
+__pycache__/
+*.pyc
+
+# Chaves e Segredos
+.env
